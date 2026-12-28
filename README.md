@@ -31,11 +31,11 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
       <h3><a href="https://github.com/t1ctack/GranInhA">GranInhA</a></h3>
       <p>Finanças por conversa: escreva “gastei 30 no mercado” e ele registra. O interpretador de português foi feito do zero e aceita erro de digitação.</p>
       <p><sub>React, Vite, Tailwind CSS, Firebase</sub></p>
-      <p><a href="https://t1ctack.github.io/#graninha"><strong>Conversar com ele</strong></a></p>
+      <p><a href="https://graninha-wheat.vercel.app"><strong>Abrir o app</strong></a></p>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/t1ctack/Ben-s-game"><img src="assets/bens-game.webp" width="100%" alt="Ben's Game: jogador cercado por inimigos e um chefe na onda 5"></a>
-      <h3><a href="https://github.com/t1ctack/Ben-s-game">Ben's Game</a></h3>
+      <a href="https://github.com/t1ctack/bens-game"><img src="assets/bens-game.webp" width="100%" alt="Ben's Game: jogador cercado por inimigos e um chefe na onda 5"></a>
+      <h3><a href="https://github.com/t1ctack/bens-game">Ben's Game</a></h3>
       <p>Jogo de sobrevivência em ondas, com inimigos que atiram, poderes e um chefe de duas fases a cada cinco ondas.</p>
       <p><sub>GameMaker, GML, pixel art</sub></p>
       <p><a href="https://t1ctack.github.io/#jogo"><strong>Jogar no navegador</strong></a></p>
@@ -54,7 +54,7 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
 | **Front-end** | React, Tailwind CSS | [GranInhA](https://github.com/t1ctack/GranInhA) |
 | | JavaScript, three.js | [Portfólio 3D](https://github.com/t1ctack/t1ctack.github.io) |
 | **Entrega** | GitHub Actions, Firebase | [Bereanos](https://github.com/t1ctack/bereanos) |
-| **Lógica** | C# orientado a objetos | [Xadrez no console](https://github.com/t1ctack/XadrezC-) |
+| **Lógica** | C# orientado a objetos | [Xadrez no console](https://github.com/t1ctack/xadrez-csharp) |
 | | Rust | [MegaStore Search](https://github.com/t1ctack/megastore-search) |
 
 <details>
@@ -67,7 +67,7 @@ I'm Luis Felipe, a Software Engineering intern at **B3**, the Brazilian stock ex
 Outside work I build my own products and study **AI and autonomous agents**:
 
 - [**Bereanos**](https://appbereanos.web.app/): a Bible reading app that works offline, syncs devices and ships itself when the tests pass.
-- [**GranInhA**](https://github.com/t1ctack/GranInhA): personal finance by chat, with a typo-tolerant Portuguese parser written from scratch.
+- [**GranInhA**](https://graninha-wheat.vercel.app): personal finance by chat, with a typo-tolerant Portuguese parser written from scratch.
 - [**Ben's Game**](https://t1ctack.github.io/#jogo): a wave survival game you can play in the browser.
 
 [3D portfolio](https://t1ctack.github.io/) · [Resume](https://t1ctack.github.io/#curriculo) · [LinkedIn](https://www.linkedin.com/in/luisfelipe2007/) · [Email](mailto:luisfelipetrabalho8@gmail.com)
