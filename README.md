@@ -1,45 +1,82 @@
-# 🐈‍⬛ Luis Felipe
+<a href="https://t1ctack.github.io/">
+  <img src="assets/capa.svg" width="100%" alt="Luis Felipe, estagiário em Engenharia de Software na B3. Ilustração 3D do loft que abre o portfólio interativo.">
+</a>
 
-**`Desenvolvedor FullStack`**
-
-Me chamo Luis Felipe, nascido em 2007, e sou de Embu das Artes, São Paulo. Atualmente, atuo como estagiário na B3, na área de Security and Financial Services, trabalhando como Engenheiro de Software em uma das empresas reconhecidas pelo selo Great Place to Work.
-
-Estou cursando Análise e Desenvolvimento de Sistemas na UniFECAF e, desde pequeno, sou apaixonado por tecnologia. Essa paixão influenciou diretamente minha trajetória e hoje tenho a felicidade de trabalhar com o que amo.
-
-Atualmente, estou me aprofundando no universo de Inteligência Artificial e Agentes Autônomos, áreas que considero essenciais para o futuro da tecnologia e da inovação.
-
----
-## 🤖 Linguagens e Tecnologias
-
-<p align="left">
-  <img alt="C#" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
-  <img alt="Java" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img alt="Python" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img alt="MySQL" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-  <img alt="JavaScript" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-  <img alt="HTML5" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img alt="CSS3" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img alt="NodeJS" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img alt="Git" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img alt="Linux" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-  <img alt="Swagger" width="40px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" />
+<p align="center">
+  <a href="https://t1ctack.github.io/"><strong>Portfólio 3D</strong></a> &nbsp;·&nbsp;
+  <a href="https://t1ctack.github.io/#curriculo"><strong>Currículo</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/luisfelipe2007/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:luisfelipetrabalho8@gmail.com"><strong>E-mail</strong></a>
 </p>
 
+## Da ideia ao deploy
+
+Sou estagiário em Engenharia de Software na **B3**, a bolsa do Brasil. Acompanho a demanda inteira, do pedido à produção, com **.NET, C#, Angular e SQL**. Curso Análise e Desenvolvimento de Sistemas na UniFECAF, até junho de 2027.
+
+Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro em Embu das Artes, São Paulo.
+
+## Projetos em destaque
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/t1ctack/bereanos"><img src="assets/bereanos.webp" width="100%" alt="Três telas do app Bereanos: trilha, início e estante de livros"></a>
+      <h3><a href="https://github.com/t1ctack/bereanos">Bereanos</a></h3>
+      <p>App para ler a Bíblia um capítulo por dia. Funciona sem internet, sincroniza aparelhos e publica sozinho quando os testes passam.</p>
+      <p><sub>JavaScript, Firebase, GitHub Actions, PWA</sub></p>
+      <p><a href="https://appbereanos.web.app/"><strong>Abrir o app</strong></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/t1ctack/GranInhA"><img src="assets/graninha.webp" width="100%" alt="Painel do GranInhA com saldo, gráfico de evolução e gastos do mês"></a>
+      <h3><a href="https://github.com/t1ctack/GranInhA">GranInhA</a></h3>
+      <p>Finanças por conversa: escreva “gastei 30 no mercado” e ele registra. O interpretador de português foi feito do zero e aceita erro de digitação.</p>
+      <p><sub>React, Vite, Tailwind CSS, Firebase</sub></p>
+      <p><a href="https://t1ctack.github.io/#graninha"><strong>Conversar com ele</strong></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/t1ctack/Ben-s-game"><img src="assets/bens-game.webp" width="100%" alt="Ben's Game: jogador cercado por inimigos e um chefe na onda 5"></a>
+      <h3><a href="https://github.com/t1ctack/Ben-s-game">Ben's Game</a></h3>
+      <p>Jogo de sobrevivência em ondas, com inimigos que atiram, poderes e um chefe de duas fases a cada cinco ondas.</p>
+      <p><sub>GameMaker, GML, pixel art</sub></p>
+      <p><a href="https://t1ctack.github.io/#jogo"><strong>Jogar no navegador</strong></a></p>
+    </td>
+  </tr>
+</table>
+
+## O que uso, e onde
+
+| | Tecnologias | Onde ver |
+|---|---|---|
+| **Trabalho** | .NET, C#, Angular, SQL, Git, Jira | B3, desde agosto de 2025 |
+| **Back-end** | Node.js, Express, MySQL | [UniFECAF Flix](https://github.com/t1ctack/unifecaf-flix) |
+| | Java, Spring Boot, JPA | [Sistema Automotivo](https://github.com/t1ctack/sistema-automotivo) |
+| | Python, Flask, pytest | [Gerenciador de Tarefas](https://github.com/t1ctack/gerenciadorTarefasTechflow) |
+| **Front-end** | React, Tailwind CSS | [GranInhA](https://github.com/t1ctack/GranInhA) |
+| | JavaScript, three.js | [Portfólio 3D](https://github.com/t1ctack/t1ctack.github.io) |
+| **Entrega** | GitHub Actions, Firebase | [Bereanos](https://github.com/t1ctack/bereanos) |
+| **Lógica** | C# orientado a objetos | [Xadrez no console](https://github.com/t1ctack/XadrezC-) |
+| | Rust | [MegaStore Search](https://github.com/t1ctack/megastore-search) |
+
+<details>
+<summary><strong>English version</strong></summary>
+
+<br>
+
+I'm Luis Felipe, a Software Engineering intern at **B3**, the Brazilian stock exchange. I follow each request from the first conversation to production, using **.NET, C#, Angular and SQL**. I'm studying Systems Analysis and Development at UniFECAF, graduating in June 2027.
+
+Outside work I build my own products and study **AI and autonomous agents**:
+
+- [**Bereanos**](https://appbereanos.web.app/): a Bible reading app that works offline, syncs devices and ships itself when the tests pass.
+- [**GranInhA**](https://github.com/t1ctack/GranInhA): personal finance by chat, with a typo-tolerant Portuguese parser written from scratch.
+- [**Ben's Game**](https://t1ctack.github.io/#jogo): a wave survival game you can play in the browser.
+
+[3D portfolio](https://t1ctack.github.io/) · [Resume](https://t1ctack.github.io/#curriculo) · [LinkedIn](https://www.linkedin.com/in/luisfelipe2007/) · [Email](mailto:luisfelipetrabalho8@gmail.com)
+
+</details>
+
 ---
 
-## 🌎 Contato
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/luisfelipe2007/" target="_blank">
-    <img 
-      src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"
-    />
-  </a>
-
-  <a href="mailto:luisfelipetrabalho8@gmail.com">
-    <img 
-      src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-    />
-  </a>
+<p align="center">
+  Está montando um time ou quer falar sobre um projeto? <a href="mailto:luisfelipetrabalho8@gmail.com">Me escreva</a>.<br>
+  <sub>🐈‍⬛ Commits revisados pelo gato.</sub>
 </p>
-
