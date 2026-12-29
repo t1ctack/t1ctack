@@ -49,7 +49,7 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
 |---|---|---|
 | **Trabalho** | .NET, C#, Angular, SQL, Git, Jira | B3, desde agosto de 2025 |
 | **Back-end** | Node.js, Express, MySQL | [UniFECAF Flix](https://github.com/t1ctack/unifecaf-flix) |
-| | Java, Spring Boot, JPA | [Sistema Automotivo](https://github.com/t1ctack/sistema-automotivo) |
+| | Java, Spring Boot, JPA | Sistema Automotivo, projeto acadêmico (código privado) |
 | | Python, Flask, pytest | [Gerenciador de Tarefas](https://github.com/t1ctack/gerenciadorTarefasTechflow) |
 | **Front-end** | React, Tailwind CSS | [GranInhA](https://github.com/t1ctack/GranInhA) |
 | | JavaScript, three.js | [Portfólio 3D](https://github.com/t1ctack/t1ctack.github.io) |
