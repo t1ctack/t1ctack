@@ -19,21 +19,30 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://github.com/t1ctack/xadrez-csharp"><img src="assets/xeque-brutal.webp" width="100%" alt="Xeque Brutal: o rei explode a dama adversária e espalha sangue pelo tabuleiro 3D"></a>
+      <h3><a href="https://github.com/t1ctack/xadrez-csharp">Xeque Brutal</a></h3>
+      <p>Xadrez 3D em que cada peça tem o próprio jeito de matar. O motor em C# roda no navegador e também em uma API com PostgreSQL.</p>
+      <p><sub>C#, .NET, WebAssembly, Angular, PostgreSQL, three.js</sub></p>
+      <p><a href="https://t1ctack.github.io/xadrez-csharp/"><strong>Jogar no navegador</strong></a></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/t1ctack/bereanos"><img src="assets/bereanos.webp" width="100%" alt="Três telas do app Bereanos: trilha, início e estante de livros"></a>
       <h3><a href="https://github.com/t1ctack/bereanos">Bereanos</a></h3>
       <p>App para ler a Bíblia um capítulo por dia. Funciona sem internet, sincroniza aparelhos e publica sozinho quando os testes passam.</p>
       <p><sub>JavaScript, Firebase, GitHub Actions, PWA</sub></p>
       <p><a href="https://appbereanos.web.app/"><strong>Abrir o app</strong></a></p>
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/t1ctack/GranInhA"><img src="assets/graninha.webp" width="100%" alt="Painel do GranInhA com saldo, gráfico de evolução e gastos do mês"></a>
       <h3><a href="https://github.com/t1ctack/GranInhA">GranInhA</a></h3>
       <p>Finanças por conversa: escreva “gastei 30 no mercado” e ele registra. O interpretador de português foi feito do zero e aceita erro de digitação.</p>
       <p><sub>React, Vite, Tailwind CSS, Firebase</sub></p>
       <p><a href="https://graninha-wheat.vercel.app"><strong>Abrir o app</strong></a></p>
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/t1ctack/bens-game"><img src="assets/bens-game.webp" width="100%" alt="Ben's Game: jogador cercado por inimigos e um chefe na onda 5"></a>
       <h3><a href="https://github.com/t1ctack/bens-game">Ben's Game</a></h3>
       <p>Jogo de sobrevivência em ondas, com inimigos que atiram, poderes e um chefe de duas fases a cada cinco ondas.</p>
@@ -54,8 +63,8 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
 | **Front-end** | React, Tailwind CSS | [GranInhA](https://github.com/t1ctack/GranInhA) |
 | | JavaScript, three.js | [Portfólio 3D](https://github.com/t1ctack/t1ctack.github.io) |
 | **Entrega** | GitHub Actions, Firebase | [Bereanos](https://github.com/t1ctack/bereanos) |
-| **Lógica** | C# orientado a objetos | [Xadrez no console](https://github.com/t1ctack/xadrez-csharp) |
-| | Rust | [MegaStore Search](https://github.com/t1ctack/megastore-search) |
+| | C#, .NET, Angular, PostgreSQL, WebAssembly | [Xeque Brutal](https://github.com/t1ctack/xadrez-csharp) |
+| **Lógica** | Rust | [MegaStore Search](https://github.com/t1ctack/megastore-search) |
 
 <details>
 <summary><strong>English version</strong></summary>
@@ -66,6 +75,7 @@ I'm Luis Felipe, a Software Engineering intern at **B3**, the Brazilian stock ex
 
 Outside work I build my own products and study **AI and autonomous agents**:
 
+- [**Xeque Brutal**](https://t1ctack.github.io/xadrez-csharp/): 3D battle chess with a C# engine running in the browser through WebAssembly.
 - [**Bereanos**](https://appbereanos.web.app/): a Bible reading app that works offline, syncs devices and ships itself when the tests pass.
 - [**GranInhA**](https://graninha-wheat.vercel.app): personal finance by chat, with a typo-tolerant Portuguese parser written from scratch.
 - [**Ben's Game**](https://t1ctack.github.io/#jogo): a wave survival game you can play in the browser.
