@@ -20,8 +20,8 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://rushbug-game.web.app/"><img src="assets/rush-bug.webp" width="100%" alt="Rush Bug: Luis e Gabi em uma esquina de São Paulo, com o nome do jogo ao lado"></a>
-      <h3><a href="https://rushbug-game.web.app/">Rush Bug</a></h3>
+      <a href="https://github.com/t1ctack/rush-bug"><img src="assets/rush-bug.webp" width="100%" alt="Rush Bug: Luis e Gabi em uma esquina de São Paulo, com o nome do jogo ao lado"></a>
+      <h3><a href="https://github.com/t1ctack/rush-bug">Rush Bug</a></h3>
       <p>Corrida infinita 3D com tiro, chefe e cartas de melhoria, em uma cidade que se desfaz atrás do jogador. Tem conta, ranking e vira app no celular. Nos testes, um robô joga corridas inteiras para provar que sempre existe saída.</p>
       <p><sub>TypeScript, three.js, Blender com Python, Firebase, GitHub Actions, PWA</sub></p>
       <p><a href="https://rushbug-game.web.app/"><strong>Jogar no navegador</strong></a></p>
@@ -70,7 +70,7 @@ Fora do trabalho, crio produtos meus e estudo **IA e agentes autônomos**. Moro 
 | | Java, Spring Boot, JPA | Sistema Automotivo, projeto acadêmico (código privado) |
 | | Python, Flask, pytest | [Gerenciador de Tarefas](https://github.com/t1ctack/gerenciadorTarefasTechflow) |
 | **Front-end** | React, Tailwind CSS | [GranInhA](https://github.com/t1ctack/GranInhA) |
-| | TypeScript, three.js, Blender | [Rush Bug](https://rushbug-game.web.app/) |
+| | TypeScript, three.js, Blender | [Rush Bug](https://github.com/t1ctack/rush-bug) |
 | | JavaScript, three.js | [Portfólio 3D](https://github.com/t1ctack/t1ctack.github.io) |
 | **Entrega** | GitHub Actions, Firebase | [Bereanos](https://github.com/t1ctack/bereanos) |
 | | C#, .NET, Angular, PostgreSQL, WebAssembly | [Xeque Brutal](https://github.com/t1ctack/xadrez-csharp) |
